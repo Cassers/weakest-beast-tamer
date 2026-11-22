@@ -3,3 +3,11 @@ __pycache__/
 /art/
 /editorial/
 /sites/
+
+# Local Atlas execution artifacts; source and task documents remain reviewable.
+scripts/preflight/runs/
+scripts/publication/runs/
+scripts/publication/inactive-bundle/
+scripts/publication/bundle.json
+scripts/publication/resources-*.json
+scripts/publication/selection-*.json

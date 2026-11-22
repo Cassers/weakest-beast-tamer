@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "memory_mode": "software-rss",
+  "memory_limit_bytes": 4294967296,
+  "watchdog_interval_seconds": 0.05,
+  "timeout_seconds": 3600,
+  "acknowledge_no_kernel_guarantee": true,
+  "preflight_only": true,
+  "expected_runner_sha256": "7e7a1410c03c99b50b7df77896e2dbfb23e4a30a962a0d535595514b529588a7",
+  "expected_child_sha256": "50627227796f7dd3a462b187511d6dca214041f2ac400c7a02ad00127ed3d69f",
+  "expected_guard_sha256": "3a7356c137b3184f234962199ec05cd63ab7eac3eb120e63803932fb30e41338",
+  "expected_bootstrap_sha256": "543d5583e0effb9dd6b84c9444e52853802feb5ed2007ca8cbb3a7ab9d6971fc"
+}
