@@ -4,7 +4,7 @@
 
 Sergio reanudó el 30 de octubre de 2026: «Vale continua con el cierre del Atlas con el nuevo flujo». Conservar el atlas local y terminar la integración y verificación pendientes. La parada del 29 de octubre queda revocada para este trabajo; la automatización permanece eliminada. No hay autorización de publicación externa, push, nueva extracción, arte ni activación en esta unidad.
 
-Repositorio actual: `/Users/sergio/projects/weakest-beast-tamer`. La antigua carpeta de Metis conserva solo el enlace README. Este documento es el único seguimiento del trabajo reanudado; los informes históricos siguen como evidencia, no autoridad nativa RDD.
+Repositorio actual: este repositorio (`Cassers/weakest-beast-tamer`). La antigua carpeta de Metis conserva solo el enlace README. Este documento es el único seguimiento del trabajo reanudado; los informes históricos siguen como evidencia, no autoridad nativa RDD.
 
 ## Estado de partida
 
@@ -29,7 +29,7 @@ Se conservaron los archivos parciales originales. Candidato rastreable en `scrip
 
 ### Resultado T1 — 30 de octubre
 
-- `python3 -B scripts/preflight/test_repairs.py`: **46 pruebas aprobadas en2.436s**,30 heredadas y16 del repair. Fixtures nuevos retenidos en `/private/tmp/atlas-preflight-tests-r45n_01f`. Primera ejecución con ruta temp alias fue rechazada; se conservó en `/var/folders/z2/qzsl88cn2815qfvhf8bjxzhr0000gn/T/atlas-preflight-tests-pbzof56a`.
+- `python3 -B scripts/preflight/test_repairs.py`: **46 pruebas aprobadas en2.436s**,30 heredadas y16 del repair. Fixtures nuevos retenidos en `/private/tmp/atlas-preflight-tests-r45n_01f`. Primera ejecución con ruta temp alias fue rechazada; se conservó en una carpeta temporal local (`atlas-preflight-tests-pbzof56a`).
 - Pruebas observables: informe tardío ausente/reemplazado/modificado, cambio de igual tamaño/mtime restaurado, fallo/emergencia/cierre incierto; audit real490b modificado entre sha y parse rechazado **antes de parsear**; valores false/0/null; archivos especiales/symlinks/oversize; bootstrap aislado; own-group/wait4; namespace; tiny main real c03 de un checkpoint sin facetas.25 salidas iguales al baseline2dd salvo el par exacto de procedencia del renderer; ningún enabled136/370/522 fabricado.
 - Los32 helpers heredados conservan AST exacto frente a fuentes cuyo SHA se comprueba. El child completo y su sentinel de primera emisión permanecen byte a byte50627227. Counts, roles, facets y módulos puros no cambian.
 - Origen: `editorial/reconciliation/full-corpus-preflight/revision-5/revision-1/`. Se copiaron únicamente los cuatro módulos necesarios para el bootstrap finito y dos tests a `scripts/preflight/`. Guard y child son byte-exactos; runner cambia solo `PROJECT=HERE.parents[4]` a `[1]` por ubicación; bootstrap actualiza solo su hash propio de runner. No nuevo harness anidado, sello ni esquema de aprobación. Tests usan fixtures temporales retenidos y no escriben logs en el archivo histórico.
@@ -84,3 +84,7 @@ Adaptación rastreable en scripts/publication: reutiliza guarded_io histórico b
 Pruebas:3 RED de raíz/renderer/intake antes del cambio;4 GREEN después. La primera suite heredada falló por fixtures macOS/var alias y lanzamiento sin flags aislados; corregida la invocación de pruebas (TMPDIR=/private/tmp, -I -S -B), guardas intactas.80 pruebas pequeñas PASS en0.749s. Se añaden tres controles de expectativas de recursos/verificador y lifecycle real del proceso para la comprobación final. Ninguna prueba stubea facetas522 ni inventa aprobación del corpus. Artefactos de ejecución y bundle se ignoran en Git; no se modifica .DS_Store.
 
 Comprobación final del candidato de publicación:83 pruebas PASS en0.810s con intérprete aislado; nuevo proceso tiny confirmó wait4exact1/GROUP_GONE y terminal duradero, configuraciones y verificador alterados rechazados. Bundle inactivo validado contra los ocho payloads exactos y sus baselines. Pendiente RDD nativo de este nuevo código; no ejecutar prepare/publish/verify antes de esa frontera.
+
+### Publicación del repositorio — 23 de diciembre de 2026
+
+Sergio autorizó hacer público solo este repositorio de herramientas, tras quitar las rutas locales de la documentación. Las fichas del atlas, la carpeta `editorial/` y las fuentes siguen fuera de GitHub, como hasta ahora. Esto no autoriza a ejecutar prepare/publish/verify, publicar el atlas ni reanudar la extracción.

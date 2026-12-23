@@ -8,9 +8,9 @@ Las fichas se redactan en español; las citas conservan el inglés de la transcr
 
 ## Fuentes y alcance
 
-- Partes 01–10: `/Users/sergio/Downloads/Weakest Beast Tamer - Parts 01-10/Part XX/Weakest Beast Tamer - Part XX - Whisper.json`.
-- Parte 11: `/Users/sergio/Downloads/Weakest Beast Tamer - Part 11 - Whisper/Weakest Beast Tamer - Part 11 - Whisper.json`.
-- Sergio autorizó añadir los textos pegados como **partes 12 y 13 provisionales**: `The fairy's end` (`7d2f8ac9-c8c0-4acb-bb3e-b1950e466da7/Texto pegado.txt`) y `The ice manifestation` (`caae3740-f4f0-4eb4-8c4b-4eccc1043a4e/Texto pegado.txt`) bajo `/Users/sergio/.codex/attachments/`. Son transcripciones de YouTube de **menor calidad**, con numeración/orden suministrado como probable. No equiparar su fiabilidad a los JSON Whisper ni resolver sus contradicciones silenciosamente.
+- Partes 01–10: `Weakest Beast Tamer - Parts 01-10/Part XX/Weakest Beast Tamer - Part XX - Whisper.json`, en la carpeta de Descargas local (fuera de este repositorio).
+- Parte 11: `Weakest Beast Tamer - Part 11 - Whisper/Weakest Beast Tamer - Part 11 - Whisper.json`, también en la carpeta de Descargas local.
+- Sergio autorizó añadir los textos pegados como **partes 12 y 13 provisionales**: `The fairy's end` y `The ice manifestation`, conservados como adjuntos locales fuera de este repositorio. Son transcripciones de YouTube de **menor calidad**, con numeración/orden suministrado como probable. No equiparar su fiabilidad a los JSON Whisper ni resolver sus contradicciones silenciosamente.
 - Son transcripciones ASR en inglés: los nombres, puntuación y atribuciones pueden contener errores. No se consulta canon externo para rellenar lagunas ni se suben fuentes a otros servicios.
 - La parte 11 ya se había terminado; las partes 01–10 finalizaron verificadas, 612 bloques, el 2026-10-27. El seguimiento de transcripción se eliminó al completarlas.
 
